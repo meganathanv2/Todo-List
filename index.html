@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Reminder Application</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body class="app-body">
+    <h2 class="app-title">Reminder Application</h2>
+
+    <form class="reminder-form" id="reminderForm">
+      <input class="form-input" type="text" id="title" placeholder="Title *" />
+
+      <select class="form-input" id="category">
+        <option value="Personal">Personal</option>
+        <option value="Work">Work</option>
+        <option value="Health">Health</option>
+        <option value="Finance">Finance</option>
+      </select>
+
+      <select class="form-input" id="priority">
+        <option value="Low">Low</option>
+        <option value="Medium">Medium</option>
+        <option value="High">High</option>
+      </select>
+
+      <textarea
+        class="form-input"
+        id="description"
+        placeholder="Description"
+      ></textarea>
+
+      <div class="date-time">
+        <input class="form-input" type="date" id="date" />
+        <input class="form-input" type="time" id="time" />
+      </div>
+
+      <select class="form-input" id="repeat">
+        <option value="None">None</option>
+        <option value="Daily">Daily</option>
+        <option value="Weekly">Weekly</option>
+        <option value="Monthly">Monthly</option>
+      </select>
+
+      <div class="notify">
+        <label class="notify-item"><input type="checkbox" /> Popup</label>
+        <label class="notify-item"><input type="checkbox" /> Sound</label>
+        <label class="notify-item"><input type="checkbox" /> Email</label>
+      </div>
+
+      <div class="form-buttons">
+        <button class="primary-btn" type="button" onclick="addReminder()">
+          Add Reminder
+        </button>
+        <button class="secondary-btn" type="reset">Reset</button>
+      </div>
+    </form>
+
+    <aside class="side-nav">
+      <div class="view-buttons">
+        <button class="view-btn" onclick="showList()">List View</button>
+        <button class="view-btn" onclick="showTable()">Table View</button>
+      </div>
+    </aside>
+
+    <div class="view-container">
+      <div id="listView"></div>
+      <div id="tableView" class="hidden"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

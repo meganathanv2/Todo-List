@@ -1,0 +1,202 @@
+.app-body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  padding: 20px;
+  margin-left: 220px;
+  transition: margin-left 0.3s;
+}
+
+.app-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.reminder-form {
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 6px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.form-input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+.date-time {
+  display: flex;
+  gap: 10px;
+}
+
+.notify {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.notify-item {
+  font-size: 14px;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  padding: 8px;
+  cursor: pointer;
+}
+
+.primary-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+}
+
+.secondary-btn {
+  background-color: #6c757d;
+  color: white;
+  border: none;
+}
+
+.view-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.view-btn {
+  width: 120px;
+}
+.side-nav {
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 200px;
+  background: #ffffff;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  z-index: 50;
+}
+
+.side-nav .view-buttons {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  gap: 12px;
+}
+
+.side-nav .view-btn {
+  width: 100%;
+  padding: 12px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.side-nav .view-btn:hover {
+  background: #0056b3;
+}
+
+.reminder-card {
+  background: white;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-left: 5px solid;
+}
+
+.reminder-card.low {
+  border-left-color: green;
+}
+
+.reminder-card.medium {
+  border-left-color: orange;
+}
+
+.reminder-card.high {
+  border-left-color: red;
+}
+
+.low {
+  border-color: green;
+}
+
+.medium {
+  border-color: orange;
+}
+
+.high {
+  border-color: red;
+}
+
+.done {
+  text-decoration: line-through;
+}
+
+.actions {
+  margin-top: 8px;
+}
+
+.view-container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.hidden {
+  display: none;
+}
+
+.table {
+  width: 100%;
+  background: white;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+
+.table tr.low {
+  background-color: #d4edda;
+}
+
+.table tr.medium {
+  background-color: #fff3cd;
+}
+
+.table tr.high {
+  background-color: #f8d7da;
+}
+@media (max-width: 600px) {
+  .date-time {
+    flex-direction: column;
+  }
+
+  .notify {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .form-buttons {
+    flex-direction: column;
+  }
+
+  .view-buttons {
+    flex-direction: column;
+  }
+
+  .view-btn {
+    width: 100%;
+  }
+}
